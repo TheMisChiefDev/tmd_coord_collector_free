@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMD Coord Collector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="panel" class="hidden">
+        <!-- Label Input Section (shown when starting a new session) -->
+        <div id="labelSection">
+            <h2>Start New Session</h2>
+            <p>Enter a label for this job type/location<br>(e.g. Roof1, Roof2, House1, House2)</p>
+            <input type="text" id="sessionLabel" placeholder="Session label..." autofocus>
+            <button id="startBtn">Begin Collection</button>
+            <button id="cancelBtn">Cancel</button>
+        </div>
+
+        <!-- Collection Section (shown after label is entered) -->
+        <div id="collectionSection" style="display: none;">
+            <h2>Collected Coords (<span id="count">0</span>)</h2>
+            <div id="list"></div>
+            <p><strong>E</strong> add • <strong>&uarr;/&darr;</strong> select • <strong>Enter</strong> delete • <strong>ALT</strong> mouse (click X) • <strong>Backspace</strong> or /pointdev stop + save</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
